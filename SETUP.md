@@ -42,7 +42,7 @@ The data is stored in a Google Sheet in **your Google (Gmail) account**.
    - **Execute as: Me**
    - **Who has access: Anyone**
    - Click **Deploy**, authorize again, then **copy the Web app URL** (`https://script.google.com/macros/s/AKfy.../exec`).
-7. Open your hosted site, expand **Grading & pass settings → Online Storage**, paste the URL into **Web app URL**, and click **Save settings**.
+7. The final web-app URL is already configured in the hosted page. If you deploy again and the URL changes, open the hosted site, expand **Grading & pass settings → Online Storage**, paste the new URL into **Web app URL**, and click **Save settings**.
 8. Optional: set `APP_TOKEN` in `Code.gs` before deploying and enter the same value in **Access token**.
 
 ### How it works
