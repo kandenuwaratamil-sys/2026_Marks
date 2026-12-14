@@ -250,18 +250,86 @@
   }
   .toast.show { opacity: 1; transform: translateY(0); }
 
-  /* ---------- Print ---------- */
+  /* ---------- Print (single-page A4 report card) ---------- */
   @media print {
-    @page { size: A4; margin: 10mm; }
-    body { background: #fff; }
+    @page { size: A4 portrait; margin: 6mm; }
+
+    html, body { margin: 0; padding: 0; background: #fff; }
+    body, .report-card { font-size: 10px; line-height: 1.12; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
     .app-header, .entry-panel, .report-toolbar, .stats, .toast, .no-print { display: none !important; }
     .layout { display: block; padding: 0; margin: 0; max-width: none; }
     .report-wrap { width: 100%; }
-    .report-card { border: none; box-shadow: none; border-radius: 0; padding: 0; }
-    .report-card::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .rc-table th, .grade-pill, .summary-box h4, .rc-info { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .rc-bottom { break-inside: avoid; }
-    .rc-table { break-inside: auto; }
+
+    .report-card {
+      width: 100%;
+      border: none;
+      box-shadow: none;
+      border-radius: 0;
+      padding: 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .report-card::before { height: 4px; }
+
+    .rc-school { padding-bottom: 5px; break-after: avoid; page-break-after: avoid; }
+    .rc-school .logo { width: 32px; height: 32px; margin-bottom: 3px; font-size: 16px; }
+    .rc-school h2 { font-size: 17px; }
+    .rc-school p { font-size: 9px; margin-top: 2px; }
+
+    .rc-title { margin: 6px 0; break-after: avoid; page-break-after: avoid; }
+    .rc-title h3 { font-size: 13px; padding: 3px 12px; letter-spacing: 2px; }
+
+    .rc-meta { margin-bottom: 6px; font-size: 9px; break-after: avoid; page-break-after: avoid; }
+    .rc-info {
+      gap: 3px 12px;
+      padding: 6px 8px;
+      margin-bottom: 8px;
+      font-size: 10px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .rc-info div { font-size: 10px; }
+    .rc-info .k { min-width: 62px; }
+
+    table.rc-table { font-size: 9.5px; }
+    .rc-table th, .rc-table td { padding: 2.5px 5px; }
+    .rc-table th { font-size: 8.5px; letter-spacing: .3px; }
+    .rc-table td.subject-name { padding-left: 7px; }
+    .rc-table tr, .rc-table thead { break-inside: avoid; page-break-inside: avoid; }
+    .rc-table tr.foot-row td { padding: 3px 5px 0; font-size: 8.5px; }
+
+    .grade-pill { min-width: 26px; padding: 1px 5px; font-size: 9px; }
+
+    .rc-bottom {
+      grid-template-columns: 1.35fr 1fr !important;
+      gap: 10px;
+      margin-top: 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .summary-box h4 { padding: 4px 8px; font-size: 9.5px; }
+    .summary-grid { grid-template-columns: 1fr 1fr; }
+    .summary-item { padding: 4px 8px; font-size: 9.5px; }
+    .summary-item .k { font-size: 8.5px; }
+    .summary-item .v { font-size: 12px; margin-top: 1px; }
+    .remarks {
+      margin-top: 7px;
+      padding: 6px 8px;
+      font-size: 9px;
+      min-height: 0;
+    }
+    .remarks b { font-size: 9px; margin-bottom: 3px; }
+
+    ._sign {
+      margin-top: 12px;
+      font-size: 9px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .sign-line { min-width: 90px; padding-top: 4px; }
+    .rc-footer { margin-top: 7px; font-size: 8px; }
   }
 </style>
 </head>
