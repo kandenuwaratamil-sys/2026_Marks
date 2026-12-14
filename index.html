@@ -230,6 +230,7 @@
   .record-info strong { display: block; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .record-info small { color: var(--muted); font-size: 11px; }
   .record-actions { display: flex; gap: 6px; flex-shrink: 0; }
+  .record-search { width: 100%; margin-bottom: 10px; }
   .empty-list { font-size: 12px; color: var(--muted); text-align: center; padding: 14px 0; }
 
   details.settings summary {
@@ -365,6 +366,7 @@
           <div class="field full"><label for="f-name">Student Name</label><input id="f-name" type="text" placeholder="e.g. Riya Sharma" /></div>
           <div class="field"><label for="f-class">Class</label><input id="f-class" type="text" placeholder="e.g. 10" /></div>
           <div class="field"><label for="f-section">Section</label><input id="f-section" type="text" placeholder="e.g. A" /></div>
+          <div class="field"><label for="f-index">Index Number</label><input id="f-index" type="text" placeholder="e.g. 6469" /></div>
           <div class="field"><label for="f-roll">Roll No.</label><input id="f-roll" type="text" placeholder="e.g. 24" /></div>
           <div class="field"><label for="f-term">Term / Exam</label><input id="f-term" type="text" placeholder="e.g. Final Exam" /></div>
           <div class="field full"><label for="f-school">School Name</label><input id="f-school" type="text" placeholder="e.g. Sunshine Public School" /></div>
@@ -427,7 +429,10 @@
 
     <div class="card">
       <div class="card-head"><h2>Saved Report Cards</h2><span id="record-count">0 saved</span></div>
-      <div class="card-body" id="records-list" style="max-height:280px;overflow:auto;"></div>
+      <div class="card-body">
+        <input id="record-search" class="record-search" type="search" placeholder="Search by name or index number…" aria-label="Search saved report cards" />
+        <div id="records-list" style="max-height:280px;overflow:auto;"></div>
+      </div>
     </div>
   </section>
 
@@ -458,7 +463,7 @@
 
   const defaultState = () => ({
     student: {
-      name: "", className: "", section: "", roll: "", term: "",
+      name: "", className: "", section: "", indexNo: "", roll: "", term: "",
       school: "", year: "", teacher: ""
     },
     subjects: [
@@ -513,6 +518,7 @@
   let online = loadOnline();
 
   let state = loadState();
+  let recordQuery = "";
   let saveTimer = null;
 
   function persist() {
@@ -586,7 +592,7 @@
   function renderStudentForm() {
     const map = {
       "f-name": "name", "f-class": "className", "f-section": "section",
-      "f-roll": "roll", "f-term": "term", "f-school": "school",
+      "f-index": "indexNo", "f-roll": "roll", "f-term": "term", "f-school": "school",
       "f-year": "year", "f-teacher": "teacher"
     };
     Object.entries(map).forEach(([id, key]) => {
@@ -675,6 +681,7 @@
       <div class="rc-info">
         <div><span class="k">Student Name</span><span class="v">${escapeHtml(s.name || "—")}</span></div>
         <div><span class="k">Class</span><span class="v">${escapeHtml(s.className || "—")}${s.section ? " - " + escapeHtml(s.section) : ""}</span></div>
+        <div><span class="k">Index No.</span><span class="v">${escapeHtml(s.indexNo || "—")}</span></div>
         <div><span class="k">Roll No.</span><span class="v">${escapeHtml(s.roll || "—")}</span></div>
         <div><span class="k">Academic Year</span><span class="v">${escapeHtml(s.year || "—")}</span></div>
       </div>
@@ -721,11 +728,20 @@
   }
 
   function renderRecords() {
-    const list = state.records;
-    $("record-count").textContent = `${list.length} saved`;
+    const q = (recordQuery || "").trim().toLowerCase();
+    const all = state.records;
+    const list = q ? all.filter((r) => {
+      const st = (r && r.student) || {};
+      return [st.name, st.indexNo, st.roll].some((v) => String(v || "").toLowerCase().includes(q));
+    }) : all;
+    $("record-count").textContent = q ? `${list.length} of ${all.length} saved` : `${all.length} saved`;
     const box = $("records-list");
-    if (!list.length) {
+    if (!all.length) {
       box.innerHTML = '<div class="empty-list">No saved report cards yet. Click <strong>Save</strong> to keep a copy.</div>';
+      return;
+    }
+    if (!list.length) {
+      box.innerHTML = '<div class="empty-list">No student matches that name or index number.</div>';
       return;
     }
     const sorted = [...list].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
@@ -733,7 +749,7 @@
       <div class="record" data-id="${r.id}">
         <div class="record-info">
           <strong>${escapeHtml(r.student?.name || "Unnamed student")}</strong>
-          <small>Class ${escapeHtml(r.student?.className || "—")} • ${escapeHtml(r.snapshot?.percentage !== null && r.snapshot?.percentage !== undefined ? Math.round(r.snapshot.percentage * 10) / 10 + "%" : "—")} • ${escapeHtml(new Date(r.savedAt || Date.now()).toLocaleDateString())}</small>
+          <small>Index ${escapeHtml(r.student?.indexNo || "—")} • Class ${escapeHtml(r.student?.className || "—")}${r.student?.section ? "-" + escapeHtml(r.student.section) : ""} • ${escapeHtml(r.snapshot?.percentage !== null && r.snapshot?.percentage !== undefined ? Math.round(r.snapshot.percentage * 10) / 10 + "%" : "—")}</small>
         </div>
         <div class="record-actions">
           <button class="btn btn-primary btn-small" type="button" data-action="load">Open</button>
@@ -849,7 +865,7 @@
 
   function fillSample() {
     state.student = {
-      name: "Riya Sharma", className: "10", section: "A", roll: "24",
+      name: "Riya Sharma", className: "10", section: "A", indexNo: "6469", roll: "24",
       term: "Final Examination", school: "Sunshine Public School",
       year: "2026–27", teacher: "Mrs. Anand"
     };
@@ -878,7 +894,7 @@
 
   const studentFields = {
     "f-name": "name", "f-class": "className", "f-section": "section",
-    "f-roll": "roll", "f-term": "term", "f-school": "school",
+    "f-index": "indexNo", "f-roll": "roll", "f-term": "term", "f-school": "school",
     "f-year": "year", "f-teacher": "teacher"
   };
   Object.entries(studentFields).forEach(([id, key]) => {
@@ -937,6 +953,11 @@
   $("btn-add-grade").addEventListener("click", () => {
     state.scale.push({ id: uid(), min: 0, label: "New" });
     renderAll();
+  });
+
+  $("record-search").addEventListener("input", (e) => {
+    recordQuery = e.target.value || "";
+    renderRecords();
   });
 
   $("records-list").addEventListener("click", (e) => {

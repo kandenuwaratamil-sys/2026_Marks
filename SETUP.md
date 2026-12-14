@@ -50,7 +50,8 @@ The data is stored in a Google Sheet in **your Google (Gmail) account**.
 - **💾 Save** stores the card in this browser AND sends it to your Google Sheet immediately.
 - **☁ Sync Online** (or **Pull from Sheet**) loads all cards from the Sheet into the current browser and merges by record ID.
 - Deleting a saved card also removes its row from the Sheet.
-- Each row contains student name, class, percentage, result, grade, totals, and the full JSON payload.
+- Each row contains student name, index number, class, percentage, result, grade, totals, and the full JSON payload.
+- Use the **Search** box under **Saved Report Cards** to filter students by name or index number.
 
 ### Privacy note
 

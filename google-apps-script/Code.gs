@@ -25,14 +25,16 @@ const APP_TOKEN = ""; // optional shared secret; leave blank to disable
 const SHEET_ID = "1K43cgeINhvnAGIqDzWc1ORQZCRfmS5TdjCbzfU3MpCQ"; // your Google Sheet
 const SHEET_NAME = "Records";
 const HEADERS = [
-  "id", "savedAt", "studentName", "className", "percentage", "result",
+  "id", "savedAt", "studentName", "indexNo", "className", "percentage", "result",
   "grade", "totalObtained", "totalMax", "payload"
 ];
+const PAYLOAD_COL = HEADERS.length; // 1-based column number
 
 function setup() {
   const ss = getSpreadsheet_();
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
+  ensureColumns_(sheet);
   sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
   sheet.setFrozenRows(1);
   sheet.autoResizeColumns(1, HEADERS.length);
@@ -97,7 +99,7 @@ function handle_(e) {
       const records = rows
         .filter((r) => r[0])
         .map((r) => {
-          try { return JSON.parse(r[9]); }
+          try { return JSON.parse(r[PAYLOAD_COL - 1]); }
           catch (err) { return null; }
         })
         .filter(Boolean)
@@ -130,6 +132,7 @@ function buildRow_(r) {
     String(r.id || ""),
     Number(r.savedAt) || Date.now(),
     String(s.name || ""),
+    String(s.indexNo || ""),
     String(s.className || ""),
     snap.percentage == null ? "" : Number(snap.percentage),
     String(snap.result || ""),
@@ -150,10 +153,40 @@ function getSheet_() {
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
-    sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
+    ensureColumns_(sheet);
     sheet.setFrozenRows(1);
+  } else {
+    ensureColumns_(sheet);
   }
   return sheet;
+}
+
+function ensureColumns_(sheet) {
+  const count = sheet.getLastColumn();
+  if (count >= HEADERS.length) return;
+
+  // Migrate the old 10-column sheet: insert Index No. before the payload column
+  // so existing saved records stay in the new payload column.
+  if (count === 10 && String(sheet.getRange(1, 10).getValue()) === "payload") {
+    sheet.insertColumnBefore(PAYLOAD_COL - 1);
+    const lastRow = sheet.getLastRow();
+    if (lastRow > 1) {
+      const payloads = sheet.getRange(2, PAYLOAD_COL, lastRow - 1, 1).getValues();
+      payloads.forEach((row, i) => {
+        try {
+          const rec = JSON.parse(row[0]);
+          const indexNo = rec && rec.student ? rec.student.indexNo || rec.student.index || "" : "";
+          if (indexNo) sheet.getRange(i + 2, 4).setValue(String(indexNo));
+        } catch (err) { /* leave blank if payload is not JSON */ }
+      });
+    }
+  } else if (count > 0) {
+    sheet.insertColumnsAfter(count, HEADERS.length - count);
+  } else {
+    sheet.insertColumnsAfter(1, HEADERS.length - 1);
+  }
+
+  sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
 }
 
 function ok_(data) {
