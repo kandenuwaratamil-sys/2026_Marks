@@ -455,7 +455,10 @@
 
   const STORAGE_KEY = "marks-dashboard-v1";
   const ONLINE_KEY = "marks-dashboard-online-v1";
-  const DEFAULT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzPRFPFt3L9qyKX2Hxgulbq1CJvsvRbd0Q7RgmfRytjvfiDjF3efKQ9eyncvxoMx5pW/exec";
+  const DEFAULT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbz7cjU2SpF9u1bRjzpzDU_Cd16PzVQyGP71eXIcelO3r1uaDSkGfe_TKaoXzEb8TUUn/exec";
+  const LEGACY_WEB_APP_URLS = [
+    "https://script.google.com/macros/s/AKfycbzPRFPFt3L9qyKX2Hxgulbq1CJvsvRbd0Q7RgmfRytjvfiDjF3efKQ9eyncvxoMx5pW/exec"
+  ];
   const $ = (id) => document.getElementById(id);
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -511,7 +514,9 @@
   function loadOnline() {
     try {
       const saved = JSON.parse(localStorage.getItem(ONLINE_KEY)) || {};
-      return { webapp: saved.webapp || DEFAULT_WEB_APP_URL, token: saved.token || "" };
+      const savedWebapp = saved.webapp || "";
+      const useDefault = !savedWebapp || LEGACY_WEB_APP_URLS.indexOf(savedWebapp) >= 0;
+      return { webapp: useDefault ? DEFAULT_WEB_APP_URL : savedWebapp, token: saved.token || "" };
     }
     catch (err) { return { webapp: DEFAULT_WEB_APP_URL, token: "" }; }
   }
