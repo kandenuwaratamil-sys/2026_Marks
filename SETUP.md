@@ -32,17 +32,18 @@ Your site will be live at: `https://YOUR-USERNAME.github.io/YOUR-REPO/`
 
 The data is stored in a Google Sheet in **your Google (Gmail) account**.
 
-1. Open [Google Sheets](https://sheets.google.com) and create a blank spreadsheet (name it e.g. `Marks Dashboard Records`).
-2. Open **Extensions → Apps Script**.
-3. Delete the default `myFunction()` code, paste the whole contents of `google-apps-script/Code.gs`, and save (Ctrl+S).
-4. Select the function `setup` in the toolbar and click **Run**. Authorize with your Google account when prompted (the first run will show "Google hasn't verified this app" → Advanced → Go to project (unsafe) → Allow — this is normal for your own script).
-5. Deploy: **Deploy → New deployment → gear icon → Web app**
+1. The script is already pointed at your sheet: `1K43cgeINhvnAGIqDzWc1ORQZCRfmS5TdjCbzfU3MpCQ` ("Online Report Sheet"). No new sheet is needed.
+2. Open your sheet: https://docs.google.com/spreadsheets/d/1K43cgeINhvnAGIqDzWc1ORQZCRfmS5TdjCbzfU3MpCQ/edit
+3. Open **Extensions → Apps Script**.
+4. Delete the default `myFunction()` code, paste the whole contents of `google-apps-script/Code.gs`, and save (Ctrl+S).
+5. Select the function `setup` in the toolbar and click **Run**. Authorize with your Google account when prompted (the first run will show "Google hasn't verified this app" → Advanced → Go to project (unsafe) → Allow — this is normal for your own script).
+6. Deploy: **Deploy → New deployment → gear icon → Web app**
    - Description: anything
    - **Execute as: Me**
    - **Who has access: Anyone**
    - Click **Deploy**, authorize again, then **copy the Web app URL** (`https://script.google.com/macros/s/AKfy.../exec`).
-6. Open your hosted site, expand **Grading & pass settings → Online Storage**, paste the URL into **Web app URL**, and click **Save settings**.
-7. Optional: set `APP_TOKEN` in `Code.gs` before deploying and enter the same value in **Access token**.
+7. Open your hosted site, expand **Grading & pass settings → Online Storage**, paste the URL into **Web app URL**, and click **Save settings**.
+8. Optional: set `APP_TOKEN` in `Code.gs` before deploying and enter the same value in **Access token**.
 
 ### How it works
 

@@ -22,6 +22,7 @@
  */
 
 const APP_TOKEN = ""; // optional shared secret; leave blank to disable
+const SHEET_ID = "1K43cgeINhvnAGIqDzWc1ORQZCRfmS5TdjCbzfU3MpCQ"; // your Google Sheet
 const SHEET_NAME = "Records";
 const HEADERS = [
   "id", "savedAt", "studentName", "className", "percentage", "result",
@@ -29,7 +30,7 @@ const HEADERS = [
 ];
 
 function setup() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = getSpreadsheet_();
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
   sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
@@ -139,8 +140,13 @@ function buildRow_(r) {
   ];
 }
 
+function getSpreadsheet_() {
+  if (SHEET_ID) return SpreadsheetApp.openById(SHEET_ID);
+  return SpreadsheetApp.getActiveSpreadsheet();
+}
+
 function getSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = getSpreadsheet_();
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
