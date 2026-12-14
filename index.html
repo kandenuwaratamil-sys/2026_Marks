@@ -736,14 +736,14 @@
     return true;
   }
 
-  function pullOnline() {
-    if (!online.webapp) { toast("Add the web-app URL first."); return; }
+  function pullOnline(silent) {
+    if (!online.webapp) { if (!silent) toast("Add the web-app URL first."); return; }
     const cbName = "marksCb_" + Math.random().toString(36).slice(2, 9);
     const script = document.createElement("script");
     const finish = (msg) => {
       delete window[cbName];
       script.remove();
-      if (msg) toast(msg);
+      if (msg && !silent) toast(msg);
     };
     const timer = setTimeout(() => finish("Sync timed out."), 12000);
     window[cbName] = (res) => {
@@ -893,8 +893,8 @@
   });
 
   $("btn-save").addEventListener("click", saveCurrent);
-  $("btn-sync").addEventListener("click", pullOnline);
-  $("btn-pull").addEventListener("click", pullOnline);
+  $("btn-sync").addEventListener("click", () => pullOnline(false));
+  $("btn-pull").addEventListener("click", () => pullOnline(false));
   $("btn-save-settings").addEventListener("click", saveOnlineSettings);
   $("btn-print").addEventListener("click", () => window.print());
   $("btn-new").addEventListener("click", newReport);
@@ -940,6 +940,9 @@
   });
 
   renderAll();
+
+  // Load saved records from the connected Google Sheet automatically.
+  if (online.webapp) pullOnline(true);
 })();
 </script>
 </body>

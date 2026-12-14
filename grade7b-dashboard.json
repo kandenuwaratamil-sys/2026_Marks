@@ -1,0 +1,3893 @@
+{
+  "student": {
+    "name": "",
+    "className": "",
+    "section": "",
+    "roll": "",
+    "term": "",
+    "school": "",
+    "year": "",
+    "teacher": ""
+  },
+  "subjects": [
+    {
+      "id": "1d7ad400",
+      "name": "Tamil Language",
+      "max": 100,
+      "marks": ""
+    },
+    {
+      "id": "03b5d86d",
+      "name": "English",
+      "max": 100,
+      "marks": ""
+    },
+    {
+      "id": "fbd47b41",
+      "name": "Mathematics",
+      "max": 100,
+      "marks": ""
+    },
+    {
+      "id": "3ea8f5f0",
+      "name": "Science",
+      "max": 100,
+      "marks": ""
+    }
+  ],
+  "passPercent": 35,
+  "scale": [
+    {
+      "id": "wj999o1f",
+      "min": 75,
+      "label": "A"
+    },
+    {
+      "id": "nf88scjo",
+      "min": 65,
+      "label": "B"
+    },
+    {
+      "id": "sk7hbbve",
+      "min": 50,
+      "label": "C"
+    },
+    {
+      "id": "fz6y0e0u",
+      "min": 35,
+      "label": "S"
+    },
+    {
+      "id": "0ijcjv2a",
+      "min": 0,
+      "label": "W"
+    }
+  ],
+  "records": [
+    {
+      "id": "v0mihg7d",
+      "savedAt": 1797266053230,
+      "student": {
+        "name": "M. Mohamad Arham",
+        "className": "7",
+        "section": "B",
+        "roll": "1",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "1o09tn33",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 31
+        },
+        {
+          "id": "5dabak8b",
+          "name": "English",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "122ocjda",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 9
+        },
+        {
+          "id": "bxst19hu",
+          "name": "Geography",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "0xnz6rfb",
+          "name": "Science",
+          "max": 100,
+          "marks": 26
+        },
+        {
+          "id": "1ephmlgb",
+          "name": "Maths",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "lrvanl5s",
+          "name": "History",
+          "max": 100,
+          "marks": 11
+        },
+        {
+          "id": "pofy07jz",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "vo1anmfh",
+          "name": "Religion",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "9bfte21q",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "4vqitbvr",
+          "name": "Islam",
+          "max": 100,
+          "marks": 40
+        },
+        {
+          "id": "k3g46quy",
+          "name": "Art",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "b7d6pxos",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "vtk6wljp",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "naulvtav",
+          "name": "ICT",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "8eqtoq3n",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "ejllbzth",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 75
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 33.846154,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 440.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "afy0e891",
+      "savedAt": 1797266053231,
+      "student": {
+        "name": "M. N. Mohamad Naafeeshan",
+        "className": "7",
+        "section": "B",
+        "roll": "2",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "a2e582tf",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 35
+        },
+        {
+          "id": "d3ob4x8e",
+          "name": "English",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "yi14h7xw",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "p297gmkg",
+          "name": "Geography",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "0wyntm7i",
+          "name": "Science",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "vjkyta52",
+          "name": "Maths",
+          "max": 100,
+          "marks": 10
+        },
+        {
+          "id": "jxsq1v63",
+          "name": "History",
+          "max": 100,
+          "marks": 13
+        },
+        {
+          "id": "rpr36dsy",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 40
+        },
+        {
+          "id": "4hw7gq2p",
+          "name": "Religion",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "x3qu1ede",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "uz4bj1q3",
+          "name": "Islam",
+          "max": 100,
+          "marks": 45
+        },
+        {
+          "id": "5fter4o7",
+          "name": "Art",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "c8ly24og",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "q6o741tm",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "t87tho5x",
+          "name": "ICT",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "0x3kx5z3",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 37
+        },
+        {
+          "id": "xvghupsx",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 53
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 31.153846,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 405.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "o7c100hs",
+      "savedAt": 1797266053233,
+      "student": {
+        "name": "S. Ridhukshan",
+        "className": "7",
+        "section": "B",
+        "roll": "3",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "qqiuyjdq",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 13
+        },
+        {
+          "id": "41t388g7",
+          "name": "English",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "l1t4fywx",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "048oxcv9",
+          "name": "Geography",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "yzxfgnaa",
+          "name": "Science",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "sg5x4eyc",
+          "name": "Maths",
+          "max": 100,
+          "marks": 4
+        },
+        {
+          "id": "pu5j5uws",
+          "name": "History",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "dytxb6dn",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 17
+        },
+        {
+          "id": "5yt1pjvr",
+          "name": "Religion",
+          "max": 100,
+          "marks": 26
+        },
+        {
+          "id": "ebn4kz4m",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "4gul48ng",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "liylrmj8",
+          "name": "Art",
+          "max": 100,
+          "marks": 35
+        },
+        {
+          "id": "89rk5y21",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "0mzvdo2t",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ijokcl58",
+          "name": "ICT",
+          "max": 100,
+          "marks": 15
+        },
+        {
+          "id": "by4tab9b",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "o9mdj2r6",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 25
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 16.538462,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 215.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "xur6j9m1",
+      "savedAt": 1797266053239,
+      "student": {
+        "name": "S. Dilosidhan",
+        "className": "7",
+        "section": "B",
+        "roll": "4",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "0py2z3cx",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 51
+        },
+        {
+          "id": "jxzshpd7",
+          "name": "English",
+          "max": 100,
+          "marks": 42
+        },
+        {
+          "id": "rgj5dk4x",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 12
+        },
+        {
+          "id": "4648rs5g",
+          "name": "Geography",
+          "max": 100,
+          "marks": 44
+        },
+        {
+          "id": "8nr7nkbh",
+          "name": "Science",
+          "max": 100,
+          "marks": 43
+        },
+        {
+          "id": "iw8ejz06",
+          "name": "Maths",
+          "max": 100,
+          "marks": 30
+        },
+        {
+          "id": "w38n0eu6",
+          "name": "History",
+          "max": 100,
+          "marks": 29
+        },
+        {
+          "id": "fpjs7ube",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 62
+        },
+        {
+          "id": "2bow2a54",
+          "name": "Religion",
+          "max": 100,
+          "marks": 52
+        },
+        {
+          "id": "cpet7k5z",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "64r74wpx",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "zcrywuty",
+          "name": "Art",
+          "max": 100,
+          "marks": 48
+        },
+        {
+          "id": "im9y6e8f",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "hoptjqq0",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ud2bp2wh",
+          "name": "ICT",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "0l241ggv",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "kz7l1f8c",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 52
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 42.384615,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 551.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "pvdivsdn",
+      "savedAt": 1797266053242,
+      "student": {
+        "name": "R. Varshan",
+        "className": "7",
+        "section": "B",
+        "roll": "5",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "5pg1al43",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 64
+        },
+        {
+          "id": "1c9gyyl9",
+          "name": "English",
+          "max": 100,
+          "marks": 68
+        },
+        {
+          "id": "sp58m27r",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "gm9r8bgc",
+          "name": "Geography",
+          "max": 100,
+          "marks": 41
+        },
+        {
+          "id": "i1gwkgvi",
+          "name": "Science",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "4gbdzabj",
+          "name": "Maths",
+          "max": 100,
+          "marks": 44
+        },
+        {
+          "id": "8xeuw3kr",
+          "name": "History",
+          "max": 100,
+          "marks": 48
+        },
+        {
+          "id": "hvzncci2",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 78
+        },
+        {
+          "id": "xttqo5wp",
+          "name": "Religion",
+          "max": 100,
+          "marks": 52
+        },
+        {
+          "id": "9ytsflyf",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ugtahc4w",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "xn32a3l7",
+          "name": "Art",
+          "max": 100,
+          "marks": 63
+        },
+        {
+          "id": "1casq0nm",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "f8arvmb0",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "cglnk0q3",
+          "name": "ICT",
+          "max": 100,
+          "marks": 66
+        },
+        {
+          "id": "w9xlo1zs",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "2oxywugw",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 70
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 56.692308,
+        "result": "FAIL",
+        "grade": "C",
+        "totalObtained": 737.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "pf79no9p",
+      "savedAt": 1797266053245,
+      "student": {
+        "name": "V. Kedeeswaran",
+        "className": "7",
+        "section": "B",
+        "roll": "6",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "0hmrcznt",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "icps2ndc",
+          "name": "English",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "0heze669",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "kndglv4p",
+          "name": "Geography",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "z6tkqxa8",
+          "name": "Science",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "yxm011ke",
+          "name": "Maths",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "atywfphw",
+          "name": "History",
+          "max": 100,
+          "marks": 25
+        },
+        {
+          "id": "rdl24dbh",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "gjmaykna",
+          "name": "Religion",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "thr6axha",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "fukc8pto",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "bubg1a2s",
+          "name": "Art",
+          "max": 100,
+          "marks": 59
+        },
+        {
+          "id": "f89qs17z",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "sslgrcdy",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "r3ndb9ln",
+          "name": "ICT",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "5ssg7oit",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 11
+        },
+        {
+          "id": "sk852f3y",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 42
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 25.923077,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 337.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "oe6vhs9k",
+      "savedAt": 1797266053247,
+      "student": {
+        "name": "S. Thilakshan",
+        "className": "7",
+        "section": "B",
+        "roll": "7",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "7la5a02s",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 67
+        },
+        {
+          "id": "xq219b2v",
+          "name": "English",
+          "max": 100,
+          "marks": 83
+        },
+        {
+          "id": "kbi4bz4g",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 13
+        },
+        {
+          "id": "khk87agv",
+          "name": "Geography",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "c1ejlx8v",
+          "name": "Science",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "eydk96hu",
+          "name": "Maths",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "o35uddr8",
+          "name": "History",
+          "max": 100,
+          "marks": 33
+        },
+        {
+          "id": "hm80udsb",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 77
+        },
+        {
+          "id": "adjlf1dg",
+          "name": "Religion",
+          "max": 100,
+          "marks": 49
+        },
+        {
+          "id": "9eo243ip",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "kig7yrjo",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "sbbv7ni0",
+          "name": "Art",
+          "max": 100,
+          "marks": 81
+        },
+        {
+          "id": "1ltf84dj",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ieenv9h0",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "j8udljie",
+          "name": "ICT",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "fxc9u314",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 66
+        },
+        {
+          "id": "13bjwlil",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 62
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 58.153846,
+        "result": "FAIL",
+        "grade": "C",
+        "totalObtained": 756.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "s0oykhgk",
+      "savedAt": 1797266053249,
+      "student": {
+        "name": "S. Jadhurshan",
+        "className": "7",
+        "section": "B",
+        "roll": "8",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "ckxbw7gi",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 15
+        },
+        {
+          "id": "rv3wlvzr",
+          "name": "English",
+          "max": 100,
+          "marks": 29
+        },
+        {
+          "id": "v1f84qbk",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "z5xhmf3q",
+          "name": "Geography",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "d24hdv5x",
+          "name": "Science",
+          "max": 100,
+          "marks": 19
+        },
+        {
+          "id": "zthla83j",
+          "name": "Maths",
+          "max": 100,
+          "marks": 8
+        },
+        {
+          "id": "lbmug5m7",
+          "name": "History",
+          "max": 100,
+          "marks": "AB"
+        },
+        {
+          "id": "9ylyc768",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "3peor7o0",
+          "name": "Religion",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "yuvxsu1x",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "nbkujyl8",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "u3mooymm",
+          "name": "Art",
+          "max": 100,
+          "marks": 39
+        },
+        {
+          "id": "thujcbqb",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "6s16b1ly",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "rz7f3nvx",
+          "name": "ICT",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "agvyilej",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 10
+        },
+        {
+          "id": "ogeezkmy",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 44
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 18.769231,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 244.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "ueeedpne",
+      "savedAt": 1797266053251,
+      "student": {
+        "name": "P. Jonaththan",
+        "className": "7",
+        "section": "B",
+        "roll": "9",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "w91kcctk",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "kbyaj9eh",
+          "name": "English",
+          "max": 100,
+          "marks": 17
+        },
+        {
+          "id": "nm91j7zg",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "d79ik6rg",
+          "name": "Geography",
+          "max": 100,
+          "marks": 40
+        },
+        {
+          "id": "ew4020q2",
+          "name": "Science",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "wzpi5lxr",
+          "name": "Maths",
+          "max": 100,
+          "marks": 8
+        },
+        {
+          "id": "m5egtco7",
+          "name": "History",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "j8ilmgof",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "dcz2scng",
+          "name": "Religion",
+          "max": 100,
+          "marks": 22
+        },
+        {
+          "id": "delzgu93",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "yqzxnmsl",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "0t9i7h3r",
+          "name": "Art",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "84m02w9y",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "sv1byx01",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "yjpqnml1",
+          "name": "ICT",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "wr6vniz9",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "73u1qa27",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 49
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 26.230769,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 341.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "y2sfued4",
+      "savedAt": 1797266053254,
+      "student": {
+        "name": "K. Yadhunath",
+        "className": "7",
+        "section": "B",
+        "roll": "10",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "awx7zojy",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "5h2lxw9x",
+          "name": "English",
+          "max": 100,
+          "marks": 54
+        },
+        {
+          "id": "iymbri1u",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 13
+        },
+        {
+          "id": "8x1yacjv",
+          "name": "Geography",
+          "max": 100,
+          "marks": 34
+        },
+        {
+          "id": "bfap1kd9",
+          "name": "Science",
+          "max": 100,
+          "marks": 62
+        },
+        {
+          "id": "ksg8ugth",
+          "name": "Maths",
+          "max": 100,
+          "marks": 46
+        },
+        {
+          "id": "v6jmaxq9",
+          "name": "History",
+          "max": 100,
+          "marks": 25
+        },
+        {
+          "id": "b726n4yd",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 56
+        },
+        {
+          "id": "rrj1sk3a",
+          "name": "Religion",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "u1as4j3y",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "8mj8t1ct",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "iftunfbc",
+          "name": "Art",
+          "max": 100,
+          "marks": 67
+        },
+        {
+          "id": "v9hxlhus",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "9mwhmud2",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "za58o9d2",
+          "name": "ICT",
+          "max": 100,
+          "marks": 36
+        },
+        {
+          "id": "ds7ul2w9",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 46
+        },
+        {
+          "id": "5vbqvt94",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 70
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 46.153846,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 600.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "prbyld86",
+      "savedAt": 1797266053256,
+      "student": {
+        "name": "O. Diloshan",
+        "className": "7",
+        "section": "B",
+        "roll": "11",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "1wdxl768",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 30
+        },
+        {
+          "id": "swtrmobd",
+          "name": "English",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "keqb3sca",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 7
+        },
+        {
+          "id": "6qx3mn3b",
+          "name": "Geography",
+          "max": 100,
+          "marks": 21
+        },
+        {
+          "id": "726pn4jz",
+          "name": "Science",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "l278deta",
+          "name": "Maths",
+          "max": 100,
+          "marks": 12
+        },
+        {
+          "id": "l30qbm3a",
+          "name": "History",
+          "max": 100,
+          "marks": 17
+        },
+        {
+          "id": "sinsr3vs",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 41
+        },
+        {
+          "id": "qg3uvkqo",
+          "name": "Religion",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "roc1jomv",
+          "name": "R.C",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "ik06wdn0",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "lq0cx7au",
+          "name": "Art",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "w71n87fm",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "r2zaqykz",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ejbec5l0",
+          "name": "ICT",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "qx97katn",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "mnav5tc6",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 40
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 25.538462,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 332.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "h11i35bj",
+      "savedAt": 1797266053258,
+      "student": {
+        "name": "U. Tharun",
+        "className": "7",
+        "section": "B",
+        "roll": "12",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "psdwk2zi",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 2
+        },
+        {
+          "id": "urps5w6g",
+          "name": "English",
+          "max": 100,
+          "marks": 15
+        },
+        {
+          "id": "gu3sahcs",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "fgcgb0vt",
+          "name": "Geography",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "hvpfm365",
+          "name": "Science",
+          "max": 100,
+          "marks": 12
+        },
+        {
+          "id": "hgeehx7v",
+          "name": "Maths",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "wvwvpo9i",
+          "name": "History",
+          "max": 100,
+          "marks": 4
+        },
+        {
+          "id": "dze5hp5m",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 9
+        },
+        {
+          "id": "y107nmhc",
+          "name": "Religion",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "0qztmmo6",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "rwqj5f3m",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ls0hsrff",
+          "name": "Art",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "j4jk9jk3",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "cpxv7mfl",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "km0xsifr",
+          "name": "ICT",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "slctks7g",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 8
+        },
+        {
+          "id": "m1kso7eo",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": ""
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 11.0,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 121.0,
+        "totalMax": 1100
+      }
+    },
+    {
+      "id": "7fo22t9a",
+      "savedAt": 1797266053263,
+      "student": {
+        "name": "S. Sashvitha",
+        "className": "7",
+        "section": "B",
+        "roll": "13",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "vficd4g1",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 55
+        },
+        {
+          "id": "toyoy18k",
+          "name": "English",
+          "max": 100,
+          "marks": 64
+        },
+        {
+          "id": "4ze4b905",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 36
+        },
+        {
+          "id": "r56stfjn",
+          "name": "Geography",
+          "max": 100,
+          "marks": 39
+        },
+        {
+          "id": "j1ydo6hj",
+          "name": "Science",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "h9o8nb6u",
+          "name": "Maths",
+          "max": 100,
+          "marks": 31
+        },
+        {
+          "id": "7qu7k8ql",
+          "name": "History",
+          "max": 100,
+          "marks": 37
+        },
+        {
+          "id": "m09emw59",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 61
+        },
+        {
+          "id": "la5bt8hi",
+          "name": "Religion",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "y98zis80",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "8y3gdlvy",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "98fl3jyd",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "3kr3uc3g",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "v40roq7m",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "qlis4tol",
+          "name": "ICT",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "ek0ras1j",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "78bsj74f",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 68
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 50.833333,
+        "result": "FAIL",
+        "grade": "C",
+        "totalObtained": 610.0,
+        "totalMax": 1200
+      }
+    },
+    {
+      "id": "dmah7vxx",
+      "savedAt": 1797266053265,
+      "student": {
+        "name": "M. A. Dhivyadevi",
+        "className": "7",
+        "section": "B",
+        "roll": "14",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "jg6ln20k",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 22
+        },
+        {
+          "id": "3podii67",
+          "name": "English",
+          "max": 100,
+          "marks": 17
+        },
+        {
+          "id": "935o9fe3",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 11
+        },
+        {
+          "id": "95vro33a",
+          "name": "Geography",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "5z0wtw2u",
+          "name": "Science",
+          "max": 100,
+          "marks": 19
+        },
+        {
+          "id": "5x170rw2",
+          "name": "Maths",
+          "max": 100,
+          "marks": 6
+        },
+        {
+          "id": "j4c4o8ix",
+          "name": "History",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "oi5lg7od",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "3vzw1vp3",
+          "name": "Religion",
+          "max": 100,
+          "marks": 10
+        },
+        {
+          "id": "bp64txev",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "3dcmgk90",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "qah7u62v",
+          "name": "Art",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "qhev7mf1",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "wxy1k5dr",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "1fpk2bg9",
+          "name": "ICT",
+          "max": 100,
+          "marks": 19
+        },
+        {
+          "id": "juo45kbj",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 11
+        },
+        {
+          "id": "veh28bd1",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 18
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 15.307692,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 199.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "yy58pfy9",
+      "savedAt": 1797266053267,
+      "student": {
+        "name": "C. Madhusika",
+        "className": "7",
+        "section": "B",
+        "roll": "15",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "tzc8yyzl",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "bxz0s57e",
+          "name": "English",
+          "max": 100,
+          "marks": 62
+        },
+        {
+          "id": "hr3cc88m",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 47
+        },
+        {
+          "id": "qj8em2ew",
+          "name": "Geography",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "d9qnfmm1",
+          "name": "Science",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "kme13oxl",
+          "name": "Maths",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "bu2yrzbw",
+          "name": "History",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "y8awso6n",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "v5qutqqz",
+          "name": "Religion",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "hv6w4uhx",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "11wrvvwi",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "u6mhac36",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "3aiuqr18",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "uzf7mjek",
+          "name": "Dance",
+          "max": 100,
+          "marks": 46
+        },
+        {
+          "id": "gc124j60",
+          "name": "ICT",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "uf23hgik",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 41
+        },
+        {
+          "id": "ecf9pssk",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 67
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 41.153846,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 535.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "qhk3sejq",
+      "savedAt": 1797266053269,
+      "student": {
+        "name": "R. Kaavya",
+        "className": "7",
+        "section": "B",
+        "roll": "16",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "tq47s2x4",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 54
+        },
+        {
+          "id": "8cickfvc",
+          "name": "English",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "566d8fy0",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 17
+        },
+        {
+          "id": "epsv7lfl",
+          "name": "Geography",
+          "max": 100,
+          "marks": 37
+        },
+        {
+          "id": "q1lqpamj",
+          "name": "Science",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "9gpulkhn",
+          "name": "Maths",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "c2grjm38",
+          "name": "History",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "j7hc2bzl",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 49
+        },
+        {
+          "id": "yry1c7ed",
+          "name": "Religion",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "nfjvpuci",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "iqqxmf5v",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "uikenci8",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "0cbfcugi",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "rv5uiiyd",
+          "name": "Dance",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "rwag1zdr",
+          "name": "ICT",
+          "max": 100,
+          "marks": 15
+        },
+        {
+          "id": "h2i4lmqe",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 29
+        },
+        {
+          "id": "syjtf47v",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 44
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 34.538462,
+        "result": "FAIL",
+        "grade": "W",
+        "totalObtained": 449.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "6r142zo9",
+      "savedAt": 1797266053271,
+      "student": {
+        "name": "V. Dhanushika",
+        "className": "7",
+        "section": "B",
+        "roll": "17",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "l2mv9dfj",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 61
+        },
+        {
+          "id": "29unr3s7",
+          "name": "English",
+          "max": 100,
+          "marks": 51
+        },
+        {
+          "id": "onf4f9ol",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 18
+        },
+        {
+          "id": "dujacz4i",
+          "name": "Geography",
+          "max": 100,
+          "marks": 45
+        },
+        {
+          "id": "p54odq6x",
+          "name": "Science",
+          "max": 100,
+          "marks": 31
+        },
+        {
+          "id": "p6b7xgd3",
+          "name": "Maths",
+          "max": 100,
+          "marks": 36
+        },
+        {
+          "id": "f3lszmpd",
+          "name": "History",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "5qup73am",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "cqbsx7ap",
+          "name": "Religion",
+          "max": 100,
+          "marks": 49
+        },
+        {
+          "id": "02md7fid",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "1x6280wi",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "lgenpmib",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "f5sukkq5",
+          "name": "Music",
+          "max": 100,
+          "marks": 86
+        },
+        {
+          "id": "tb2hrc6i",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "93sjpg4z",
+          "name": "ICT",
+          "max": 100,
+          "marks": 26
+        },
+        {
+          "id": "591g0756",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 54
+        },
+        {
+          "id": "y4mlmlnn",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 71
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 47.692308,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 620.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "wcoi3uub",
+      "savedAt": 1797266053273,
+      "student": {
+        "name": "N. Dhulakshika",
+        "className": "7",
+        "section": "B",
+        "roll": "18",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "ntboszfw",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 63
+        },
+        {
+          "id": "6fszwfi9",
+          "name": "English",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "8zi93oqd",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 9
+        },
+        {
+          "id": "g6doxf4e",
+          "name": "Geography",
+          "max": 100,
+          "marks": 49
+        },
+        {
+          "id": "p7ottcje",
+          "name": "Science",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "61p7147x",
+          "name": "Maths",
+          "max": 100,
+          "marks": 10
+        },
+        {
+          "id": "drlxbhop",
+          "name": "History",
+          "max": 100,
+          "marks": 45
+        },
+        {
+          "id": "57hrda08",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 76
+        },
+        {
+          "id": "2zlyn4ij",
+          "name": "Religion",
+          "max": 100,
+          "marks": 80
+        },
+        {
+          "id": "2a10wnnx",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "kjtbii19",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "7g0ohtse",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "gfise7fu",
+          "name": "Music",
+          "max": 100,
+          "marks": 89
+        },
+        {
+          "id": "1tc9b8gq",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ytnihnur",
+          "name": "ICT",
+          "max": 100,
+          "marks": 50
+        },
+        {
+          "id": "5prha21p",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 47
+        },
+        {
+          "id": "wpr0fi6p",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 70
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 51.153846,
+        "result": "FAIL",
+        "grade": "C",
+        "totalObtained": 665.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "nbrhr7pj",
+      "savedAt": 1797266053274,
+      "student": {
+        "name": "R. Prameetha",
+        "className": "7",
+        "section": "B",
+        "roll": "19",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "h3ve4yby",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 86
+        },
+        {
+          "id": "negfulnn",
+          "name": "English",
+          "max": 100,
+          "marks": 80
+        },
+        {
+          "id": "b3h2qli1",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "li191wyp",
+          "name": "Geography",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "7hv5p4pe",
+          "name": "Science",
+          "max": 100,
+          "marks": 57
+        },
+        {
+          "id": "r3r3eq9r",
+          "name": "Maths",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "hiw2r6lz",
+          "name": "History",
+          "max": 100,
+          "marks": 64
+        },
+        {
+          "id": "gv0t027e",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 88
+        },
+        {
+          "id": "kkfz782v",
+          "name": "Religion",
+          "max": 100,
+          "marks": 92
+        },
+        {
+          "id": "rds70r0p",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "kbcfxep6",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "9s2necv6",
+          "name": "Art",
+          "max": 100,
+          "marks": 86
+        },
+        {
+          "id": "u3oq1vb2",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "yfewsy2v",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "f0kk02sy",
+          "name": "ICT",
+          "max": 100,
+          "marks": 86
+        },
+        {
+          "id": "jm98nslk",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 75
+        },
+        {
+          "id": "whpdchi0",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 78
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 73.0,
+        "result": "FAIL",
+        "grade": "B",
+        "totalObtained": 949.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "e9k6449a",
+      "savedAt": 1797266053275,
+      "student": {
+        "name": "D. Ramya",
+        "className": "7",
+        "section": "B",
+        "roll": "20",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "tinj9a4j",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 63
+        },
+        {
+          "id": "qzqvobnf",
+          "name": "English",
+          "max": 100,
+          "marks": 48
+        },
+        {
+          "id": "g451f6dw",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 13
+        },
+        {
+          "id": "72at3p9i",
+          "name": "Geography",
+          "max": 100,
+          "marks": 30
+        },
+        {
+          "id": "rg2v5w6w",
+          "name": "Science",
+          "max": 100,
+          "marks": 35
+        },
+        {
+          "id": "cudeb6iy",
+          "name": "Maths",
+          "max": 100,
+          "marks": 14
+        },
+        {
+          "id": "8ur3qrj4",
+          "name": "History",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "t18kcwfm",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 66
+        },
+        {
+          "id": "0ms1i7lb",
+          "name": "Religion",
+          "max": 100,
+          "marks": 55
+        },
+        {
+          "id": "75upfz28",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "3qwcbbel",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "5d9arw9o",
+          "name": "Art",
+          "max": 100,
+          "marks": 75
+        },
+        {
+          "id": "465zq169",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "wlum00k1",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "pkbghi8e",
+          "name": "ICT",
+          "max": 100,
+          "marks": 20
+        },
+        {
+          "id": "er3z6nub",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "qxyityye",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 55
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 42.307692,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 550.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "thidwojx",
+      "savedAt": 1797266053277,
+      "student": {
+        "name": "L. Priyashalini",
+        "className": "7",
+        "section": "B",
+        "roll": "21",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "604zbd24",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 61
+        },
+        {
+          "id": "3aqgpsf1",
+          "name": "English",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "bjgjdhcp",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 16
+        },
+        {
+          "id": "ccgkbw9j",
+          "name": "Geography",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "jya9qw9v",
+          "name": "Science",
+          "max": 100,
+          "marks": 44
+        },
+        {
+          "id": "uv45d4ke",
+          "name": "Maths",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "50uefkht",
+          "name": "History",
+          "max": 100,
+          "marks": 34
+        },
+        {
+          "id": "hi3htyed",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 63
+        },
+        {
+          "id": "eyesvwl7",
+          "name": "Religion",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "4zfcm62w",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "46ts06rs",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "7krevloy",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "ngjp0uzd",
+          "name": "Music",
+          "max": 100,
+          "marks": 93
+        },
+        {
+          "id": "1bxrmedm",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "kxw8u8oe",
+          "name": "ICT",
+          "max": 100,
+          "marks": 24
+        },
+        {
+          "id": "xcn3lvwj",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 40
+        },
+        {
+          "id": "2vmiic08",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 65
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 51.461538,
+        "result": "FAIL",
+        "grade": "C",
+        "totalObtained": 669.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "3qccpjq1",
+      "savedAt": 1797266053279,
+      "student": {
+        "name": "Y. Meeriyam",
+        "className": "7",
+        "section": "B",
+        "roll": "22",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "yhdhpufu",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "ypu095wh",
+          "name": "English",
+          "max": 100,
+          "marks": 66
+        },
+        {
+          "id": "f6bowdbc",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 12
+        },
+        {
+          "id": "ojzw0n1g",
+          "name": "Geography",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "i4b8z1b9",
+          "name": "Science",
+          "max": 100,
+          "marks": 37
+        },
+        {
+          "id": "0b0204lp",
+          "name": "Maths",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "azjdtv8f",
+          "name": "History",
+          "max": 100,
+          "marks": 27
+        },
+        {
+          "id": "y7ycni6x",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 67
+        },
+        {
+          "id": "rxp6bsnp",
+          "name": "Religion",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "09o1i1hm",
+          "name": "R.C",
+          "max": 100,
+          "marks": 75
+        },
+        {
+          "id": "onwcg4eu",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "y683rfpy",
+          "name": "Art",
+          "max": 100,
+          "marks": 58
+        },
+        {
+          "id": "lybqap8j",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "wfa6bm8f",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "97qdjc5l",
+          "name": "ICT",
+          "max": 100,
+          "marks": 21
+        },
+        {
+          "id": "apkf4k7y",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 41
+        },
+        {
+          "id": "3530sgjy",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 65
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 46.461538,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 604.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "legq6lxz",
+      "savedAt": 1797266053280,
+      "student": {
+        "name": "D. Sadhurshini",
+        "className": "7",
+        "section": "B",
+        "roll": "23",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "okpbyg6c",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "5mzsaj5a",
+          "name": "English",
+          "max": 100,
+          "marks": 26
+        },
+        {
+          "id": "rw5yhe9k",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 9
+        },
+        {
+          "id": "5rnhsrws",
+          "name": "Geography",
+          "max": 100,
+          "marks": 32
+        },
+        {
+          "id": "zp1v6vcf",
+          "name": "Science",
+          "max": 100,
+          "marks": 29
+        },
+        {
+          "id": "7b2ffwr2",
+          "name": "Maths",
+          "max": 100,
+          "marks": 30
+        },
+        {
+          "id": "pe7blaki",
+          "name": "History",
+          "max": 100,
+          "marks": 23
+        },
+        {
+          "id": "4o7l4d2a",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 41
+        },
+        {
+          "id": "k0w6wo2h",
+          "name": "Religion",
+          "max": 100,
+          "marks": 39
+        },
+        {
+          "id": "qpzynafi",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "t0dejona",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "wqjbgn3y",
+          "name": "Art",
+          "max": 100,
+          "marks": 69
+        },
+        {
+          "id": "aun7mk1z",
+          "name": "Music",
+          "max": 100,
+          "marks": 82
+        },
+        {
+          "id": "15aya183",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "kwltram8",
+          "name": "ICT",
+          "max": 100,
+          "marks": 34
+        },
+        {
+          "id": "4kmd2n4l",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 36
+        },
+        {
+          "id": "8kknc54k",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 50
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 38.428571,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 538.0,
+        "totalMax": 1400
+      }
+    },
+    {
+      "id": "86d9k0bl",
+      "savedAt": 1797266053282,
+      "student": {
+        "name": "D. Sadhurshika",
+        "className": "7",
+        "section": "B",
+        "roll": "24",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "9b2326h7",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 38
+        },
+        {
+          "id": "4hr85uwm",
+          "name": "English",
+          "max": 100,
+          "marks": 37
+        },
+        {
+          "id": "6osgcg6j",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 15
+        },
+        {
+          "id": "mh8nshba",
+          "name": "Geography",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "kszb21is",
+          "name": "Science",
+          "max": 100,
+          "marks": 30
+        },
+        {
+          "id": "gxptdza4",
+          "name": "Maths",
+          "max": 100,
+          "marks": 34
+        },
+        {
+          "id": "fnkowy8x",
+          "name": "History",
+          "max": 100,
+          "marks": 21
+        },
+        {
+          "id": "ebnbujww",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 69
+        },
+        {
+          "id": "rthjjevo",
+          "name": "Religion",
+          "max": 100,
+          "marks": 59
+        },
+        {
+          "id": "lvm5motd",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "09n3evfl",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "r1puq3iy",
+          "name": "Art",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "f8d0b0kz",
+          "name": "Music",
+          "max": 100,
+          "marks": 71
+        },
+        {
+          "id": "043i1bkb",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "pc8zew83",
+          "name": "ICT",
+          "max": 100,
+          "marks": 28
+        },
+        {
+          "id": "qdoid8ft",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 65
+        },
+        {
+          "id": "j45i3y5b",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 57
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 42.461538,
+        "result": "FAIL",
+        "grade": "S",
+        "totalObtained": 552.0,
+        "totalMax": 1300
+      }
+    },
+    {
+      "id": "swzpem51",
+      "savedAt": 1797266053285,
+      "student": {
+        "name": "N. Yashwini",
+        "className": "7",
+        "section": "B",
+        "roll": "25",
+        "term": "3rd Term",
+        "school": "MT/Kandenuwara T.M.V.",
+        "year": "2026",
+        "teacher": ""
+      },
+      "subjects": [
+        {
+          "id": "cexkdvj3",
+          "name": "Tamil Language",
+          "max": 100,
+          "marks": 68
+        },
+        {
+          "id": "47cez0z6",
+          "name": "English",
+          "max": 100,
+          "marks": 83
+        },
+        {
+          "id": "mhuk1bib",
+          "name": "Sinhala",
+          "max": 100,
+          "marks": 47
+        },
+        {
+          "id": "vr9nmue1",
+          "name": "Geography",
+          "max": 100,
+          "marks": 53
+        },
+        {
+          "id": "hc93qero",
+          "name": "Science",
+          "max": 100,
+          "marks": 48
+        },
+        {
+          "id": "x6tlvt76",
+          "name": "Maths",
+          "max": 100,
+          "marks": 43
+        },
+        {
+          "id": "85pnh2et",
+          "name": "History",
+          "max": 100,
+          "marks": 60
+        },
+        {
+          "id": "6bxd6pa1",
+          "name": "Civic Education",
+          "max": 100,
+          "marks": 86
+        },
+        {
+          "id": "p3ads5l6",
+          "name": "Religion",
+          "max": 100,
+          "marks": 68
+        },
+        {
+          "id": "20rtfka5",
+          "name": "R.C",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "je9vys48",
+          "name": "Islam",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "uidnfdw2",
+          "name": "Art",
+          "max": 100,
+          "marks": 71
+        },
+        {
+          "id": "nzovzecr",
+          "name": "Music",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "noiocy7d",
+          "name": "Dance",
+          "max": 100,
+          "marks": ""
+        },
+        {
+          "id": "n95vykbw",
+          "name": "ICT",
+          "max": 100,
+          "marks": 66
+        },
+        {
+          "id": "02gh5g9l",
+          "name": "P.T.S.",
+          "max": 100,
+          "marks": 76
+        },
+        {
+          "id": "1asgycj9",
+          "name": "H.P.T",
+          "max": 100,
+          "marks": 77
+        }
+      ],
+      "passPercent": 35,
+      "scale": [
+        {
+          "id": "wj999o1f",
+          "min": 75,
+          "label": "A"
+        },
+        {
+          "id": "nf88scjo",
+          "min": 65,
+          "label": "B"
+        },
+        {
+          "id": "sk7hbbve",
+          "min": 50,
+          "label": "C"
+        },
+        {
+          "id": "fz6y0e0u",
+          "min": 35,
+          "label": "S"
+        },
+        {
+          "id": "0ijcjv2a",
+          "min": 0,
+          "label": "W"
+        }
+      ],
+      "snapshot": {
+        "percentage": 65.076923,
+        "result": "PASS",
+        "grade": "B",
+        "totalObtained": 846.0,
+        "totalMax": 1300
+      }
+    }
+  ]
+}
