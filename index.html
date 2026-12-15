@@ -159,10 +159,10 @@
   }
   .rc-school { text-align: center; border-bottom: 2px solid #1e293b; padding-bottom: 14px; }
   .rc-school .logo {
-    width: 54px; height: 54px; margin: 0 auto 8px; border-radius: 50%;
-    background: var(--primary-soft); color: var(--primary);
+    width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 50%;
+    background: #fff; color: var(--primary);
     display: grid; place-items: center; font-size: 26px; font-weight: 800;
-    border: 2px solid #c7d2fe;
+    border: 2px solid #c7d2fe; overflow: hidden;
   }
   .rc-school h2 { margin: 0; font-size: 22px; letter-spacing: .4px; }
   .rc-school p { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
@@ -253,6 +253,7 @@
 
   /* ---------- Print (single-page A4 report card) ---------- */
   @media print {
+    .login-gate { display:none !important; }
     @page { size: A4 portrait; margin: 6mm; }
 
     html, body { margin: 0; padding: 0; background: #fff; }
@@ -275,7 +276,7 @@
     .report-card::before { height: 4px; }
 
     .rc-school { padding-bottom: 5px; break-after: avoid; page-break-after: avoid; }
-    .rc-school .logo { width: 32px; height: 32px; margin-bottom: 3px; font-size: 16px; }
+    .rc-school .logo { width: 38px; height: 38px; margin-bottom: 3px; font-size: 16px; overflow:hidden; }
     .rc-school h2 { font-size: 17px; }
     .rc-school p { font-size: 9px; margin-top: 2px; }
 
@@ -332,9 +333,133 @@
     .sign-line { min-width: 90px; padding-top: 4px; }
     .rc-footer { margin-top: 7px; font-size: 8px; }
   }
+
+  /* ---------- Login / Admin Portal ---------- */
+  .login-gate {
+    position: fixed; inset: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: center;
+    background: #011F5B; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+    overflow: auto; padding: 24px;
+  }
+  .login-gate.hidden { display: none; }
+  .login-bg-mesh { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events:none; }
+  .login-bg-mesh::before { content:''; position:absolute; width:900px;height:900px; top:-300px;left:-200px; background:radial-gradient(circle, rgba(0,174,239,.18) 0%, transparent 65%); }
+  .login-bg-mesh::after { content:''; position:absolute; width:700px;height:700px; bottom:-200px;right:-100px; background:radial-gradient(circle, rgba(2,62,138,.35) 0%, transparent 65%); }
+  .login-bg-grid { position:fixed; inset:0; z-index:0; pointer-events:none; background-image: linear-gradient(rgba(0,174,239,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,174,239,.06) 1px, transparent 1px); background-size:48px 48px; }
+  .login-orb { position:fixed; border-radius:50%; pointer-events:none; z-index:0; }
+  .login-orb.o1{width:320px;height:320px;top:5%;right:10%;background:radial-gradient(circle,rgba(0,119,182,.22),transparent 70%);}
+  .login-orb.o2{width:200px;height:200px;bottom:15%;left:8%;background:radial-gradient(circle,rgba(0,174,239,.15),transparent 70%);}
+  .login-orb.o3{width:140px;height:140px;top:60%;right:5%;background:radial-gradient(circle,rgba(201,168,76,.12),transparent 70%);}
+  .login-card {
+    position:relative; z-index:10; width:440px; max-width:100%;
+    background: rgba(255,255,255,.04); border:1px solid rgba(0,174,239,.25);
+    border-radius:24px; padding:2.4rem 2.4rem 2rem; backdrop-filter: blur(20px);
+    box-shadow: 0 0 0 1px rgba(0,174,239,.08), 0 8px 40px rgba(0,0,0,.45), 0 0 80px rgba(0,119,182,.12), inset 0 1px 0 rgba(255,255,255,.08);
+    color:#fff;
+  }
+  .login-card::before { content:''; position:absolute; top:0; left:20%; right:20%; height:2px; background:linear-gradient(90deg, transparent, #00AEEF, #C9A84C, #00AEEF, transparent); border-radius:2px; }
+  .login-logo-wrap { display:flex; justify-content:center; margin-bottom:1rem; }
+  .login-logo-ring { width:110px; height:110px; border-radius:50%; padding:5px; background:linear-gradient(135deg,#00AEEF,#023E8A); box-shadow:0 0 0 4px rgba(0,174,239,.15), 0 8px 32px rgba(0,0,0,.4); position:relative; }
+  .login-logo-ring img { width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; background:#fff; }
+  .login-logo-ring::after { content:''; position:absolute; inset:-6px; border-radius:50%; border:2px solid rgba(0,174,239,.35); }
+  .login-school-name { text-align:center; margin-bottom:.3rem; }
+  .login-school-name h1 { margin:0; font-family: Georgia, 'Times New Roman', serif; font-size:.92rem; font-weight:700; letter-spacing:.1em; color:#00AEEF; text-transform:uppercase; line-height:1.45; }
+  .login-school-name .motto { font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:#C9A84C; font-weight:600; margin-top:.25rem; }
+  .login-divider { display:flex; align-items:center; gap:.8rem; margin:1.1rem 0 1.4rem; }
+  .login-divider-line { flex:1; height:1px; background:linear-gradient(90deg, transparent, rgba(0,174,239,.4), transparent); }
+  .login-divider-label { font-size:.65rem; letter-spacing:.22em; text-transform:uppercase; color:rgba(255,255,255,.55); font-weight:700; white-space:nowrap; }
+  .login-form-group { margin-bottom:1rem; }
+  .login-form-group label { display:block; font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(0,174,239,.85); margin-bottom:.45rem; }
+  .login-input-wrap { position:relative; }
+  .login-input-icon { position:absolute; left:.9rem; top:50%; transform:translateY(-50%); font-size:.95rem; opacity:.65; pointer-events:none; }
+  .login-card input[type="text"], .login-card input[type="password"] {
+    width:100%; padding:.82rem 2.8rem .82rem 2.6rem; background:rgba(255,255,255,.05);
+    border:1.5px solid rgba(0,174,239,.2); border-radius:12px; color:#fff;
+    font-size:.95rem; font-weight:600; outline:none; transition:border-color .2s, box-shadow .2s;
+  }
+  .login-card input::placeholder { color:rgba(255,255,255,.28); font-weight:400; }
+  .login-card input:focus { border-color:#00AEEF; box-shadow:0 0 0 3px rgba(0,174,239,.15); background:rgba(0,174,239,.07); }
+  .login-eye-btn { position:absolute; right:.8rem; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; color:rgba(255,255,255,.55); font-size:1rem; padding:4px; }
+  .login-eye-btn:hover { color:#00AEEF; }
+  .login-options { display:flex; justify-content:space-between; align-items:center; margin-bottom:1.3rem; gap:10px; flex-wrap:wrap; }
+  .login-remember { display:flex; align-items:center; gap:.5rem; font-size:.78rem; color:rgba(255,255,255,.6); font-weight:600; cursor:pointer; }
+  .login-remember input { width:16px; height:16px; accent-color:#00AEEF; }
+  .login-forgot { font-size:.76rem; color:#00AEEF; text-decoration:none; font-weight:700; }
+  .login-btn {
+    width:100%; padding:.95rem; border:none; border-radius:12px;
+    background:linear-gradient(135deg,#0077B6 0%, #00AEEF 100%); color:#fff;
+    font-size:.88rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase;
+    cursor:pointer; box-shadow:0 4px 20px rgba(0,119,182,.4);
+  }
+  .login-btn:hover { transform:translateY(-1px); box-shadow:0 8px 28px rgba(0,119,182,.5); }
+  .login-btn:disabled { opacity:.7; cursor:default; transform:none; }
+  .login-error { display:none; align-items:center; gap:.6rem; background:rgba(220,53,69,.12); border:1px solid rgba(220,53,69,.3); border-radius:10px; padding:.65rem 1rem; margin-bottom:1rem; font-size:.82rem; color:#ff9a9a; font-weight:600; }
+  .login-error.show { display:flex; }
+  .login-footer { text-align:center; margin-top:1.2rem; font-size:.72rem; color:rgba(255,255,255,.45); letter-spacing:.06em; }
+  .login-footer span { color:rgba(0,174,239,.7); }
+  .login-success { display:none; position:absolute; inset:0; border-radius:24px; background:rgba(2,62,138,.96); flex-direction:column; align-items:center; justify-content:center; gap:1rem; z-index:20; }
+  .login-success.show { display:flex; }
+  .login-success .check { font-size:3rem; color:#7dd3fc; }
+  .login-success .txt { font-family: Georgia, 'Times New Roman', serif; font-size:1rem; font-weight:700; color:#00AEEF; letter-spacing:.12em; text-align:center; }
+  .login-success .sub { font-size:.8rem; color:rgba(255,255,255,.6); }
+  .app-locked .app-header, .app-locked .layout { display:none !important; }
+
+  .rc-school .logo img.report-logo-img { width:100%; height:100%; object-fit:cover; border-radius:50%; display:block; }
 </style>
 </head>
-<body>
+<body class="app-locked">
+
+<div class="login-gate" id="login-gate" aria-label="Admin login">
+  <div class="login-bg-mesh"></div>
+  <div class="login-bg-grid"></div>
+  <div class="login-orb o1"></div>
+  <div class="login-orb o2"></div>
+  <div class="login-orb o3"></div>
+  <div class="login-card">
+    <div class="login-success" id="login-success">
+      <div class="check">&#10003;</div>
+      <div class="txt">Welcome, Administrator</div>
+      <div class="sub">Opening dashboard...</div>
+    </div>
+    <div class="login-logo-wrap">
+      <div class="login-logo-ring">
+        <img src="school-logo.jpg" alt="School crest" />
+      </div>
+    </div>
+    <div class="login-school-name">
+      <h1>GP/MT/RAT/Kandenuwara<br>Tamil Maha Vidyalaya</h1>
+      <div class="motto">Practice In Order to Knowledge</div>
+    </div>
+    <div class="login-divider">
+      <div class="login-divider-line"></div>
+      <span class="login-divider-label">Admin Portal</span>
+      <div class="login-divider-line"></div>
+    </div>
+    <div class="login-error" id="login-error"><span>&#9888;</span> Invalid username or password. Please try again.</div>
+    <div class="login-form-group">
+      <label for="login-username">Username</label>
+      <div class="login-input-wrap">
+        <span class="login-input-icon">&#128100;</span>
+        <input type="text" id="login-username" placeholder="Enter your username" autocomplete="username" />
+      </div>
+    </div>
+    <div class="login-form-group">
+      <label for="login-password">Password</label>
+      <div class="login-input-wrap">
+        <span class="login-input-icon">&#128274;</span>
+        <input type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password" />
+        <button class="login-eye-btn" id="login-eye" type="button" title="Show/Hide password">&#128065;</button>
+      </div>
+    </div>
+    <div class="login-options">
+      <label class="login-remember"><input type="checkbox" id="login-remember" /> Remember me</label>
+      <span class="login-forgot">Admin access only</span>
+    </div>
+    <button class="login-btn" id="login-btn" type="button">Sign In</button>
+    <div class="login-footer">Authorised access only &nbsp;&bull;&nbsp; <span>&copy; 2026 Kandenuwara Tamil MV</span></div>
+  </div>
+</div>
+
 
 <header class="app-header no-print">
   <div class="brand">
@@ -674,7 +799,7 @@
 
     $("report-card").innerHTML = `
       <div class="rc-school">
-        <div class="logo">🎓</div>
+        <div class="logo"><img src="school-logo.jpg" alt="School crest" class="report-logo-img" /></div>
         <h2>${escapeHtml(s.school || "Your School Name")}</h2>
         <p>${escapeHtml(s.year ? "Academic Year: " + s.year : "Academic Year: —")} &nbsp;•&nbsp; Official Academic Report</p>
       </div>
@@ -1034,6 +1159,64 @@
   });
 
   renderAll();
+
+
+  /* ------------------ Admin login ------------------ */
+  const AUTH_KEY = "marks-dashboard-auth-v1";
+  const ADMIN_USER = "admin";
+  const ADMIN_PASS = "admin";
+  function isAuthed() {
+    try { return sessionStorage.getItem(AUTH_KEY) === "ok" || localStorage.getItem(AUTH_KEY) === "ok"; }
+    catch (err) { return false; }
+  }
+  function showApp() {
+    document.body.classList.remove("app-locked");
+    const gate = $("login-gate");
+    if (gate) gate.classList.add("hidden");
+  }
+  function showLogin() {
+    document.body.classList.add("app-locked");
+    const gate = $("login-gate");
+    if (gate) gate.classList.remove("hidden");
+  }
+  function doLogin() {
+    const u = ($("login-username").value || "").trim();
+    const p = ($("login-password").value || "").trim();
+    const err = $("login-error");
+    err.classList.remove("show");
+    if (u === ADMIN_USER && p === ADMIN_PASS) {
+      const remember = $("login-remember").checked;
+      try {
+        sessionStorage.setItem(AUTH_KEY, "ok");
+        if (remember) localStorage.setItem(AUTH_KEY, "ok"); else localStorage.removeItem(AUTH_KEY);
+      } catch (e) {}
+      $("login-btn").disabled = true;
+      $("login-btn").textContent = "Signing in...";
+      $("login-success").classList.add("show");
+      setTimeout(showApp, 700);
+    } else {
+      err.classList.add("show");
+      $("login-password").value = "";
+      $("login-password").focus();
+    }
+  }
+  $("login-btn").addEventListener("click", doLogin);
+  ["login-username","login-password"].forEach((id) => {
+    $(id).addEventListener("keydown", (e) => { if (e.key === "Enter") doLogin(); });
+  });
+  $("login-eye").addEventListener("click", () => {
+    const p = $("login-password");
+    p.type = p.type === "password" ? "text" : "password";
+  });
+  $("btn-logout").addEventListener("click", () => {
+    try { sessionStorage.removeItem(AUTH_KEY); localStorage.removeItem(AUTH_KEY); } catch (e) {}
+    $("login-success").classList.remove("show");
+    $("login-btn").disabled = false;
+    $("login-btn").textContent = "Sign In";
+    $("login-password").value = "";
+    showLogin();
+  });
+  if (isAuthed()) { showApp(); } else { showLogin(); }
 
   // Load saved records from the connected Google Sheet automatically.
   if (online.webapp) pullOnline(true);
