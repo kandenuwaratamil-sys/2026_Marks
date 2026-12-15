@@ -643,6 +643,7 @@
 
   const STORAGE_KEY = "marks-dashboard-v1";
   const ONLINE_KEY = "marks-dashboard-online-v1";
+  const ONLINE_IDS_KEY = "marks-dashboard-online-ids-v1";
   const DEFAULT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbz7cjU2SpF9u1bRjzpzDU_Cd16PzVQyGP71eXIcelO3r1uaDSkGfe_TKaoXzEb8TUUn/exec";
   const LEGACY_WEB_APP_URLS = [
     "https://script.google.com/macros/s/AKfycbzPRFPFt3L9qyKX2Hxgulbq1CJvsvRbd0Q7RgmfRytjvfiDjF3efKQ9eyncvxoMx5pW/exec"
@@ -1106,6 +1107,15 @@
     return true;
   }
 
+  function onlineIdsFromStorage() {
+    const raw = localStorage.getItem(ONLINE_IDS_KEY);
+    if (raw === null) return null; // first sync: treat existing cached records as Sheet-backed
+    try {
+      const parsed = JSON.parse(raw);
+      return new Set((Array.isArray(parsed) ? parsed : []).map(String));
+    } catch (err) { return null; }
+  }
+
   function pullOnline(silent) {
     if (!online.webapp) { if (!silent) toast("Add the web-app URL first."); return; }
     const cbName = "marksCb_" + Math.random().toString(36).slice(2, 9);
@@ -1122,9 +1132,18 @@
         finish("Sync failed: " + ((res && res.error) || "bad response"));
         return;
       }
-      const byId = new Map(state.records.map((r) => [r.id, r]));
-      res.records.forEach((r) => { if (r && r.id) byId.set(r.id, normalizeRecord(r)); });
+      const sheetById = new Map();
+      res.records.forEach((r) => { if (r && r.id) sheetById.set(String(r.id), normalizeRecord(r)); });
+      const previous = onlineIdsFromStorage() || new Set(state.records.map((r) => String(r.id)));
+      // Drop records that came from the Sheet but have since been deleted there;
+      // keep purely local saves that have not been synced yet.
+      const kept = state.records.filter((r) => r && r.id &&
+        !(previous.has(String(r.id)) && !sheetById.has(String(r.id))));
+      const byId = new Map(kept.map((r) => [String(r.id), r]));
+      sheetById.forEach((r, id) => byId.set(id, r));
       state.records = [...byId.values()].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
+      try { localStorage.setItem(ONLINE_IDS_KEY, JSON.stringify([...sheetById.keys()])); }
+      catch (err) { console.warn("Could not save sync index:", err); }
       persist();
       renderRecords();
       renderTermStudents();
