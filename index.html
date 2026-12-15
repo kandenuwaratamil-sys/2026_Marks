@@ -555,7 +555,13 @@
     <div class="card">
       <div class="card-head"><h2>Saved Report Cards</h2><span id="record-count">0 saved</span></div>
       <div class="card-body">
-        <input id="record-search" class="record-search" type="search" placeholder="Search by name or index number…" aria-label="Search saved report cards" />
+        <input id="record-search" class="record-search" type="search" placeholder="Search by name or index number…" aria-label="Search saved report cards" / style="flex:1 1 220px;" />
+      <select id="record-term-filter" class="record-search" aria-label="Filter by term" style="flex:0 0 180px;max-width:100%;margin-bottom:10px;">
+        <option value="">All terms</option>
+        <option value="1st Term">1st Term</option>
+        <option value="2nd Term">2nd Term</option>
+        <option value="3rd Term">3rd Term</option>
+      </select>
         <div id="records-list" style="max-height:280px;overflow:auto;"></div>
       </div>
     </div>
@@ -649,6 +655,7 @@
 
   let state = loadState();
   let recordQuery = "";
+  let recordTermFilter = "";
   let saveTimer = null;
 
   function persist() {
@@ -686,24 +693,26 @@
     const subjects = state.subjects.map((s) => {
       const max = Number(s.max) || 0;
       const raw = s.marks;
-      const hasMark = raw !== "" && raw !== null && raw !== undefined && !Number.isNaN(Number(raw));
-      const marks = hasMark ? Number(raw) : null;
-      const pct = hasMark && max > 0 ? (marks / max) * 100 : null;
+      const isAB = typeof raw === "string" && raw.trim().toUpperCase() === "AB";
+      const hasNum = !isAB && raw !== "" && raw !== null && raw !== undefined && !Number.isNaN(Number(raw)) && String(raw).trim() !== "";
+      const marks = isAB ? "AB" : (hasNum ? Number(raw) : null);
+      const pct = hasNum && max > 0 ? (Number(marks) / max) * 100 : null;
       return {
         ...s, max, marks, pct,
-        clampedMarks: hasMark ? Math.max(0, Math.min(marks, max)) : null,
-        grade: pct !== null ? gradeFor(pct) : "—",
-        passed: pct !== null ? pct >= pass : false
+        clampedMarks: hasNum ? Math.max(0, Math.min(Number(marks), max)) : null,
+        grade: isAB ? "AB" : (pct !== null ? gradeFor(pct) : "?"),
+        passed: isAB ? false : (pct !== null ? pct >= pass : false),
+        isAB
       };
     });
-    const entered = subjects.filter((s) => s.pct !== null);
-    const totalObtained = entered.reduce((sum, s) => sum + (Number(s.clampedMarks) || 0), 0);
+    const entered = subjects.filter((s) => s.pct !== null || s.isAB);
+    const totalObtained = subjects.reduce((sum, s) => sum + (Number(s.clampedMarks) || 0), 0);
     const totalMax = entered.reduce((sum, s) => sum + (Number(s.max) || 0), 0);
     const percentage = totalMax > 0 && entered.length > 0 ? (totalObtained / totalMax) * 100 : null;
     const complete = entered.length === subjects.length && subjects.length > 0;
-    const result = !complete || percentage === null ? "—" :
-      (entered.every((s) => s.passed) && percentage >= pass ? "PASS" : "FAIL");
-    const overallGrade = percentage === null ? "—" : gradeFor(percentage);
+    const result = !complete || percentage === null ? "?" :
+      (entered.every((s) => !s.isAB && s.passed) && percentage >= pass ? "PASS" : "FAIL");
+    const overallGrade = percentage === null ? "?" : gradeFor(percentage);
 
     const peers = state.records.filter((r) =>
       r && r.snapshot && r.snapshot.result === "PASS" &&
@@ -740,7 +749,7 @@
       <div class="subject-row" data-id="${s.id}">
         <input type="text" class="s-name" value="${escapeHtml(s.name)}" placeholder="Subject ${i + 1}" aria-label="Subject name" />
         <input type="number" class="s-max" value="${escapeHtml(s.max)}" min="1" aria-label="Maximum marks" />
-        <input type="number" class="s-marks" value="${escapeHtml(s.marks)}" min="0" aria-label="Marks obtained" placeholder="—" />
+                <input type="text" class="s-marks" value="${escapeHtml(s.marks)}" inputmode="decimal" aria-label="Marks obtained (number or AB)" placeholder="?" />
         <button class="icon-btn" type="button" data-action="remove" title="Remove subject" aria-label="Remove subject">×</button>
       </div>`).join("");
   }
@@ -782,7 +791,7 @@
       return `<tr>
         <td class="subject-name">${escapeHtml(sub.name || `Subject ${i + 1}`)}</td>
         <td>${escapeHtml(sub.max)}</td>
-        <td>${sub.marks === null ? '<span class="empty-note">—</span>' : escapeHtml(sub.clampedMarks)}</td>
+        <td>${sub.marks === null ? '<span class="empty-note">?</span>' : escapeHtml(sub.isAB ? "AB" : sub.clampedMarks)}</td>
         <td>${fmt(sub.pct)}${sub.pct === null ? "" : "%"}</td>
         <td><span class="grade-pill ${gradeClass(grade)}">${escapeHtml(grade)}</span></td>
         <td>${status}</td>
@@ -859,19 +868,22 @@
 
   function renderRecords() {
     const q = (recordQuery || "").trim().toLowerCase();
+    const tf = (recordTermFilter || "").trim().toLowerCase();
     const all = state.records;
-    const list = q ? all.filter((r) => {
+    const list = all.filter((r) => {
       const st = (r && r.student) || {};
-      return [st.name, st.indexNo, st.roll].some((v) => String(v || "").toLowerCase().includes(q));
-    }) : all;
-    $("record-count").textContent = q ? `${list.length} of ${all.length} saved` : `${all.length} saved`;
+      if (tf && String(st.term || "").trim().toLowerCase() !== tf) return false;
+      if (!q) return true;
+      return [st.name, st.indexNo, st.roll, st.term].some((v) => String(v || "").toLowerCase().includes(q));
+    });
+    $("record-count").textContent = (q || tf) ? `${list.length} of ${all.length} saved` : `${all.length} saved`;
     const box = $("records-list");
     if (!all.length) {
       box.innerHTML = '<div class="empty-list">No saved report cards yet. Click <strong>Save</strong> to keep a copy.</div>';
       return;
     }
     if (!list.length) {
-      box.innerHTML = '<div class="empty-list">No student matches that name or index number.</div>';
+      box.innerHTML = '<div class="empty-list">No saved report cards match your search/filter.</div>';
       return;
     }
     const sorted = [...list].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
@@ -879,11 +891,11 @@
       <div class="record" data-id="${r.id}">
         <div class="record-info">
           <strong>${escapeHtml(r.student?.name || "Unnamed student")}</strong>
-          <small>Index ${escapeHtml(r.student?.indexNo || "—")} • Class ${escapeHtml(r.student?.className || "—")}${r.student?.section ? "-" + escapeHtml(r.student.section) : ""} • ${escapeHtml(r.snapshot?.percentage !== null && r.snapshot?.percentage !== undefined ? Math.round(r.snapshot.percentage * 10) / 10 + "%" : "—")}</small>
+          <small>Index ${escapeHtml(r.student?.indexNo || "-")} ? ${escapeHtml(r.student?.term || "Term -")} ? Class ${escapeHtml(r.student?.className || "-")}${r.student?.section ? "-" + escapeHtml(r.student.section) : ""} ? ${escapeHtml(r.snapshot?.percentage !== null && r.snapshot?.percentage !== undefined ? Math.round(r.snapshot.percentage * 10) / 10 + "%" : "-")}</small>
         </div>
         <div class="record-actions">
           <button class="btn btn-primary btn-small" type="button" data-action="load">Open</button>
-          <button class="btn btn-danger btn-small" type="button" data-action="delete">×</button>
+          <button class="btn btn-danger btn-small" type="button" data-action="delete">Delete</button>
         </div>
       </div>`).join("");
   }
@@ -1087,6 +1099,12 @@
 
   $("record-search").addEventListener("input", (e) => {
     recordQuery = e.target.value || "";
+    renderRecords();
+  });
+
+  const termFilterEl = $("record-term-filter");
+  if (termFilterEl) termFilterEl.addEventListener("change", (e) => {
+    recordTermFilter = e.target.value || "";
     renderRecords();
   });
 
