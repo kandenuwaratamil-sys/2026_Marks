@@ -52,6 +52,17 @@
   .brand h1 { margin: 0; font-size: 21px; letter-spacing: .2px; }
   .brand p { margin: 3px 0 0; font-size: 13px; opacity: .82; }
   .header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .header-term {
+    display: flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.32);
+    padding: 7px 12px; border-radius: 11px;
+  }
+  .header-term label { color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; }
+  .header-term select {
+    width: auto; min-width: 140px; padding: 7px 10px; border-radius: 8px;
+    border: 1px solid rgba(255,255,255,.45); background: #fff; color: var(--ink);
+    font-size: 13px; font-weight: 650;
+  }
   .btn {
     border: 1px solid transparent; border-radius: 10px;
     padding: 10px 16px; font-size: 13px; font-weight: 650;
@@ -232,6 +243,27 @@
   .record-actions { display: flex; gap: 6px; flex-shrink: 0; }
   .record-search { width: 100%; margin-bottom: 10px; }
   .empty-list { font-size: 12px; color: var(--muted); text-align: center; padding: 14px 0; }
+
+  /* ---------- Students by term ---------- */
+  .term-students { max-width: 1600px; margin: 20px auto 0; padding: 0 24px; }
+  .term-students .card { margin-bottom: 0; }
+  .table-scroll { overflow-x: auto; }
+  .term-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .term-table th, .term-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .term-table th {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .5px;
+    color: var(--muted); background: #f8fafc;
+  }
+  .term-table tbody tr { cursor: pointer; }
+  .term-table tbody tr:hover { background: #f5f7ff; }
+  .term-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .term-table .who { font-weight: 650; }
+  .term-table .sub { color: var(--muted); font-size: 11px; }
+  .term-empty { padding: 22px; text-align: center; color: var(--muted); font-size: 13px; }
+  @media (max-width: 700px) {
+    .term-students { padding: 0 12px; }
+    .header-term { width: 100%; }
+  }
 
   details.settings summary {
     cursor: pointer; font-size: 13px; font-weight: 650; color: #475569;
@@ -470,6 +502,15 @@
     </div>
   </div>
   <div class="header-actions">
+    <div class="header-term">
+      <label for="global-term-filter">Term</label>
+      <select id="global-term-filter" aria-label="Filter students and marks by term">
+        <option value="">All terms</option>
+        <option value="1st Term">1st Term</option>
+        <option value="2nd Term">2nd Term</option>
+        <option value="3rd Term">3rd Term</option>
+      </select>
+    </div>
     <button class="btn btn-ghost" id="btn-sample" type="button">✨ Load Sample</button>
     <button class="btn btn-ghost" id="btn-new" type="button">＋ New</button>
     <button class="btn btn-ghost" id="btn-import" type="button">⬆ Import</button>
@@ -477,9 +518,30 @@
     <button class="btn btn-ghost" id="btn-save" type="button">💾 Save</button>
     <button class="btn btn-ghost" id="btn-sync" type="button">☁ Sync Online</button>
     <button class="btn btn-ghost" id="btn-print" type="button" style="background:#fff;color:#3730a3;">🖨 Print / PDF</button>
+    <button class="btn btn-ghost" id="btn-logout" type="button">Logout</button>
   </div>
   <input type="file" id="file-import" accept="application/json" hidden />
 </header>
+
+<!-- ============ STUDENTS BY TERM ============ -->
+<section class="term-students no-print" id="term-students" aria-label="Students by term">
+  <div class="card">
+    <div class="card-head">
+      <h2>Students by Term</h2>
+      <span id="student-term-count">0 students</span>
+    </div>
+    <div class="card-body table-scroll" style="padding:0;">
+      <table class="term-table">
+        <thead><tr>
+          <th>Index No.</th><th>Student</th><th>Roll</th>
+          <th class="num">Marks</th><th class="num">Total</th><th class="num">%</th>
+          <th>Grade</th><th>Result</th>
+        </tr></thead>
+        <tbody id="term-students-body"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
 <main class="layout">
   <!-- ============ ENTRY PANEL ============ -->
@@ -555,13 +617,8 @@
     <div class="card">
       <div class="card-head"><h2>Saved Report Cards</h2><span id="record-count">0 saved</span></div>
       <div class="card-body">
-        <input id="record-search" class="record-search" type="search" placeholder="Search by name or index number…" aria-label="Search saved report cards" / style="flex:1 1 220px;" />
-      <select id="record-term-filter" class="record-search" aria-label="Filter by term" style="flex:0 0 180px;max-width:100%;margin-bottom:10px;">
-        <option value="">All terms</option>
-        <option value="1st Term">1st Term</option>
-        <option value="2nd Term">2nd Term</option>
-        <option value="3rd Term">3rd Term</option>
-      </select>
+        <input id="record-search" class="record-search" type="search" placeholder="Search by name or index number…" aria-label="Search saved report cards" style="flex:1 1 220px;" />
+        <p style="font-size:11px;color:var(--muted);margin:0 0 10px;">Use the <strong>Term</strong> filter at the top to show one term at a time.</p>
         <div id="records-list" style="max-height:280px;overflow:auto;"></div>
       </div>
     </div>
@@ -608,6 +665,7 @@
       { id: uid(), name: "Hindi", max: 100, marks: "" },
       { id: uid(), name: "Computer Science", max: 100, marks: "" }
     ],
+    resultMode: "",
     passPercent: 35,
     scale: [
       { id: uid(), min: 90, label: "A+" },
@@ -623,6 +681,38 @@
 
   function uid() { return Math.random().toString(36).slice(2, 10); }
 
+  // Older records held a plain "marks" array; convert them to the current schema.
+  function normalizeRecord(r) {
+    if (!r || !r.id) return r;
+    const out = { ...r, student: { ...(r.student || {}) } };
+    if (!Array.isArray(out.subjects) && Array.isArray(r.marks)) {
+      out.subjects = r.marks.map((m, i) => ({
+        id: uid(),
+        name: m.subject || m.name || `Subject ${i + 1}`,
+        max: Number(m.max) || 100,
+        marks: m.obtained !== undefined ? m.obtained : (m.marks ?? "")
+      }));
+      delete out.marks;
+      out.resultMode = "entered";
+    }
+    if (!out.snapshot) {
+      const subs = (out.subjects || []).map((s) => {
+        const raw = s.marks;
+        const isAB = typeof raw === "string" && raw.trim().toUpperCase() === "AB";
+        const n = !isAB && raw !== "" && raw !== null && raw !== undefined && !Number.isNaN(Number(raw)) ? Number(raw) : null;
+        return { max: Number(s.max) || 100, marks: n };
+      });
+      const scored = subs.filter((s) => s.marks !== null);
+      const totalMax = scored.reduce((sum, s) => sum + s.max, 0);
+      const totalObtained = scored.reduce((sum, s) => sum + Math.max(0, Math.min(s.marks, s.max)), 0);
+      out.snapshot = {
+        percentage: totalMax ? (totalObtained / totalMax) * 100 : null,
+        result: "—", grade: "—", totalObtained, totalMax
+      };
+    }
+    return out;
+  }
+
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
@@ -635,7 +725,7 @@
           student: { ...base.student, ...(saved.student || {}) },
           subjects: Array.isArray(saved.subjects) && saved.subjects.length ? saved.subjects : base.subjects,
           scale: Array.isArray(saved.scale) && saved.scale.length ? saved.scale : base.scale,
-          records: Array.isArray(saved.records) ? saved.records : []
+          records: Array.isArray(saved.records) ? saved.records.map(normalizeRecord) : []
         };
       }
     } catch (err) { console.warn("Could not load saved data:", err); }
@@ -655,7 +745,7 @@
 
   let state = loadState();
   let recordQuery = "";
-  let recordTermFilter = "";
+  let activeTerm = "";
   let saveTimer = null;
 
   function persist() {
@@ -684,7 +774,7 @@
     const l = String(label).toUpperCase();
     if (["A+", "A", "B+", "B", "O", "EX"].includes(l)) return "g-good";
     if (["C", "C+", "D", "D+"].includes(l)) return "g-ok";
-    if (["F", "FAIL", "E"].includes(l)) return "g-bad";
+    if (["F", "FAIL", "E", "W"].includes(l)) return "g-bad";
     return "g-ok";
   }
 
@@ -705,11 +795,15 @@
         isAB
       };
     });
+    const scored = subjects.filter((s) => s.pct !== null);
     const entered = subjects.filter((s) => s.pct !== null || s.isAB);
-    const totalObtained = subjects.reduce((sum, s) => sum + (Number(s.clampedMarks) || 0), 0);
-    const totalMax = entered.reduce((sum, s) => sum + (Number(s.max) || 0), 0);
-    const percentage = totalMax > 0 && entered.length > 0 ? (totalObtained / totalMax) * 100 : null;
-    const complete = entered.length === subjects.length && subjects.length > 0;
+    const totalObtained = scored.reduce((sum, s) => sum + (Number(s.clampedMarks) || 0), 0);
+    const totalMax = scored.reduce((sum, s) => sum + (Number(s.max) || 0), 0);
+    const percentage = totalMax > 0 && scored.length > 0 ? (totalObtained / totalMax) * 100 : null;
+    // Imported term sheets leave unused elective columns blank; judge recorded marks only.
+    const complete = state.resultMode === "entered"
+      ? scored.length > 0
+      : (entered.length === subjects.length && subjects.length > 0);
     const result = !complete || percentage === null ? "?" :
       (entered.every((s) => !s.isAB && s.passed) && percentage >= pass ? "PASS" : "FAIL");
     const overallGrade = percentage === null ? "?" : gradeFor(percentage);
@@ -717,6 +811,7 @@
     const peers = state.records.filter((r) =>
       r && r.snapshot && r.snapshot.result === "PASS" &&
       String(r.student.className || "").trim().toLowerCase() === String(state.student.className || "").trim().toLowerCase() &&
+      String(r.student.term || "").trim().toLowerCase() === String(state.student.term || "").trim().toLowerCase() &&
       r.snapshot.percentage != null
     );
     let rank = null;
@@ -866,9 +961,16 @@
     `;
   }
 
+  function byRoll(a, b) {
+    const ra = Number(a.student?.roll) || 0;
+    const rb = Number(b.student?.roll) || 0;
+    if (ra !== rb) return ra - rb;
+    return String(a.student?.indexNo || "").localeCompare(String(b.student?.indexNo || ""), undefined, { numeric: true });
+  }
+
   function renderRecords() {
     const q = (recordQuery || "").trim().toLowerCase();
-    const tf = (recordTermFilter || "").trim().toLowerCase();
+    const tf = activeTerm.trim().toLowerCase();
     const all = state.records;
     const list = all.filter((r) => {
       const st = (r && r.student) || {};
@@ -886,18 +988,58 @@
       box.innerHTML = '<div class="empty-list">No saved report cards match your search/filter.</div>';
       return;
     }
-    const sorted = [...list].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
-    box.innerHTML = sorted.map((r) => `
-      <div class="record" data-id="${r.id}">
+    const sorted = [...list].sort(byRoll);
+    box.innerHTML = sorted.map((r) => {
+      const st = r.student || {};
+      const snap = r.snapshot || {};
+      const pct = snap.percentage !== null && snap.percentage !== undefined
+        ? `${Math.round(snap.percentage * 10) / 10}%` : "—";
+      return `
+      <div class="record" data-id="${escapeHtml(r.id)}">
         <div class="record-info">
-          <strong>${escapeHtml(r.student?.name || "Unnamed student")}</strong>
-          <small>Index ${escapeHtml(r.student?.indexNo || "-")} ? ${escapeHtml(r.student?.term || "Term -")} ? Class ${escapeHtml(r.student?.className || "-")}${r.student?.section ? "-" + escapeHtml(r.student.section) : ""} ? ${escapeHtml(r.snapshot?.percentage !== null && r.snapshot?.percentage !== undefined ? Math.round(r.snapshot.percentage * 10) / 10 + "%" : "-")}</small>
+          <strong>${escapeHtml(st.name || "Unnamed student")}</strong>
+          <small>Index ${escapeHtml(st.indexNo || "-")} • ${escapeHtml(st.term || "Term -")} • Roll ${escapeHtml(st.roll || "-")} • ${escapeHtml(pct)} • ${escapeHtml(snap.grade || "-")}</small>
         </div>
         <div class="record-actions">
           <button class="btn btn-primary btn-small" type="button" data-action="load">Open</button>
           <button class="btn btn-danger btn-small" type="button" data-action="delete">Delete</button>
         </div>
-      </div>`).join("");
+      </div>`;
+    }).join("");
+  }
+
+  // Top-of-page table: one row per student in the selected term.
+  function renderTermStudents() {
+    const tf = activeTerm.trim().toLowerCase();
+    const list = state.records.filter((r) => {
+      const st = (r && r.student) || {};
+      if (tf && String(st.term || "").trim().toLowerCase() !== tf) return false;
+      return Array.isArray(r.subjects) && r.subjects.length > 0;
+    }).sort(byRoll);
+    $("student-term-count").textContent = `${list.length} students${activeTerm ? " • " + activeTerm : ""}`;
+    const body = $("term-students-body");
+    if (!list.length) {
+      body.innerHTML = '<tr><td colspan="8" class="term-empty">No students for this term yet. Click <strong>Sync Online</strong> to load the term sheets from the Google Sheet.</td></tr>';
+      return;
+    }
+    body.innerHTML = list.map((r) => {
+      const st = r.student || {};
+      const snap = r.snapshot || {};
+      const pct = snap.percentage !== null && snap.percentage !== undefined
+        ? `${(Math.round(snap.percentage * 10) / 10).toFixed(1)}%` : "—";
+      const recorded = (r.subjects || []).filter((s) => s.marks !== "" && s.marks !== null && s.marks !== undefined).length;
+      const grade = snap.grade || "—";
+      return `<tr data-id="${escapeHtml(r.id)}" title="Click to open this student's report card">
+        <td>${escapeHtml(st.indexNo || "-")}</td>
+        <td><span class="who">${escapeHtml(st.name || "Unnamed student")}</span><br><span class="sub">${escapeHtml(st.school || "")}</span></td>
+        <td>${escapeHtml(st.roll || "-")}</td>
+        <td class="num">${recorded}/${(r.subjects || []).length}</td>
+        <td class="num">${snap.totalObtained ?? "—"} / ${snap.totalMax ?? "—"}</td>
+        <td class="num">${escapeHtml(pct)}</td>
+        <td><span class="grade-pill ${gradeClass(grade)}">${escapeHtml(grade)}</span></td>
+        <td>${escapeHtml(snap.result || "—")}</td>
+      </tr>`;
+    }).join("");
   }
 
   function renderAll() {
@@ -908,6 +1050,7 @@
     renderStats(c);
     renderReport(c);
     renderRecords();
+    renderTermStudents();
   }
 
   function renderLive() {
@@ -927,6 +1070,7 @@
       savedAt: Date.now(),
       student: JSON.parse(JSON.stringify(state.student)),
       subjects: JSON.parse(JSON.stringify(state.subjects)),
+      resultMode: state.resultMode || "",
       passPercent: state.passPercent,
       scale: JSON.parse(JSON.stringify(state.scale)),
       snapshot: {
@@ -979,10 +1123,11 @@
         return;
       }
       const byId = new Map(state.records.map((r) => [r.id, r]));
-      res.records.forEach((r) => { if (r && r.id) byId.set(r.id, r); });
+      res.records.forEach((r) => { if (r && r.id) byId.set(r.id, normalizeRecord(r)); });
       state.records = [...byId.values()].sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
       persist();
       renderRecords();
+      renderTermStudents();
       finish(`Synced ${res.records.length} record(s).`);
     };
     script.onerror = () => { clearTimeout(timer); finish("Sync failed (check URL/deployment)."); };
@@ -993,10 +1138,13 @@
   }
 
   function loadRecord(id) {
-    const record = state.records.find((r) => r.id === id);
-    if (!record) return;
+    const found = state.records.find((r) => r.id === id);
+    if (!found) return;
+    const record = normalizeRecord(found);
+    state.records[state.records.indexOf(found)] = record;
     state.student = { ...defaultState().student, ...(record.student || {}) };
     state.subjects = JSON.parse(JSON.stringify(record.subjects || defaultState().subjects));
+    state.resultMode = record.resultMode || "";
     if (Array.isArray(record.scale) && record.scale.length) state.scale = JSON.parse(JSON.stringify(record.scale));
     if (record.passPercent !== undefined) state.passPercent = record.passPercent;
     persist();
@@ -1006,6 +1154,7 @@
   }
 
   function fillSample() {
+    state.resultMode = "";
     state.student = {
       name: "Riya Sharma", className: "10", section: "A", indexNo: "6469", roll: "24",
       term: "Final Examination", school: "Sunshine Public School",
@@ -1020,6 +1169,7 @@
 
   function newReport() {
     const keep = {
+      resultMode: "",
       passPercent: state.passPercent,
       scale: state.scale,
       records: state.records,
@@ -1102,10 +1252,15 @@
     renderRecords();
   });
 
-  const termFilterEl = $("record-term-filter");
-  if (termFilterEl) termFilterEl.addEventListener("change", (e) => {
-    recordTermFilter = e.target.value || "";
+  $("global-term-filter").addEventListener("change", (e) => {
+    activeTerm = e.target.value || "";
     renderRecords();
+    renderTermStudents();
+  });
+
+  $("term-students-body").addEventListener("click", (e) => {
+    const row = e.target.closest("tr[data-id]");
+    if (row) loadRecord(row.dataset.id);
   });
 
   $("records-list").addEventListener("click", (e) => {
@@ -1163,7 +1318,7 @@
           student: { ...base.student, ...(parsed.student || {}) },
           subjects: Array.isArray(parsed.subjects) && parsed.subjects.length ? parsed.subjects : base.subjects,
           scale: Array.isArray(parsed.scale) && parsed.scale.length ? parsed.scale : base.scale,
-          records: Array.isArray(parsed.records) ? parsed.records : []
+          records: Array.isArray(parsed.records) ? parsed.records.map(normalizeRecord) : []
         };
         persist();
         renderAll();
@@ -1226,7 +1381,8 @@
     const p = $("login-password");
     p.type = p.type === "password" ? "text" : "password";
   });
-  $("btn-logout").addEventListener("click", () => {
+  const logoutBtn = $("btn-logout");
+  if (logoutBtn) logoutBtn.addEventListener("click", () => {
     try { sessionStorage.removeItem(AUTH_KEY); localStorage.removeItem(AUTH_KEY); } catch (e) {}
     $("login-success").classList.remove("show");
     $("login-btn").disabled = false;
